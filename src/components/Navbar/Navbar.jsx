@@ -34,7 +34,7 @@ function Navbar() {
         </li>
       </ul>
 
-      <a href="#" className={styles.callButton}>
+      <a href="tel:+17633989244" className={styles.callButton}>
         Call Us
       </a>
       <button

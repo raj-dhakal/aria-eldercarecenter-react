@@ -4,16 +4,17 @@
   justify-content: space-between;
   align-items: center;
   padding: 16px 80px;
-  background-color: lightgray;
+  background-color: var(--white);
 }
 .logo {
   display: flex;
   align-items: center;
   gap: 10px;
+  line-height: 1.2;
 }
 
 .logo img {
-  height: 100px;
+  height: 60px;
 }
 
 .navLinks {
@@ -51,7 +52,7 @@
   cursor: pointer;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
   .navLinks {
     display: none;
   }
@@ -62,10 +63,18 @@
     top: 100%;
     left: 0;
     right: 0;
-    background-color: lightgray;
+    background-color: var(--white);
     padding: 16px 24px;
   }
   .menuButton {
     display: block;
+  }
+   .navbar {
+    padding: 16px 24px;    /* smaller side padding on small screens */
+  }
+  .callButton {
+    margin-left: auto; /* take all empty space on the left → push right */
+    margin-right: 16px; /* small gap before the ☰ button */
+    white-space: nowrap;   /* keep "Call Us" on one line */
   }
 }
