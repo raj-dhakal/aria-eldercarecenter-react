@@ -15,7 +15,7 @@ function Navbar() {
 
       <ul className={menuOpen ? `${styles.navLinks} ${styles.open}` : styles.navLinks}>
         <li>
-          <a href="#">Home</a>
+          <a href="#" className={styles.active}>Home</a>
         </li>
         <li>
           <a href="#">About</a>

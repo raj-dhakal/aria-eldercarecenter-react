@@ -38,6 +38,10 @@
   font-weight: 500;
   color: var(--text-dark);
 }
+.navLinks .active {
+  font-weight: 700;          /* bolder */
+  color: var(--green-dark);  /* dark green from your paint shelf */
+}
 
 .navLinks a:hover {
   color: var(--green-dark);
@@ -51,6 +55,7 @@
   color: var(--green-dark);
   cursor: pointer;
 }
+
 
 @media (max-width: 1024px) {
   .navLinks {
