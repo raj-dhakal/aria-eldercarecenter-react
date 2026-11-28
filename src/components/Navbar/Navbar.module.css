@@ -69,12 +69,12 @@
   .menuButton {
     display: block;
   }
-   .navbar {
-    padding: 16px 24px;    /* smaller side padding on small screens */
+  .navbar {
+    padding: 16px 24px; /* smaller side padding on small screens */
   }
   .callButton {
     margin-left: auto; /* take all empty space on the left → push right */
     margin-right: 16px; /* small gap before the ☰ button */
-    white-space: nowrap;   /* keep "Call Us" on one line */
+    white-space: nowrap; /* keep "Call Us" on one line */
   }
 }
