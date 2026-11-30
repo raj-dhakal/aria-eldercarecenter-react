@@ -15,9 +15,16 @@ function Hero() {
           <a href="#" className={styles.secondaryButton}>Schedule a Tour</a>
         </div>
       </div>
-      <div className={styles.imageBox}>
-        <img src={heroImage} alt="A doctor showing an older man his scan results on a tablet" />
-      </div>
+    <div className={styles.imageBox}>
+  <img src={heroImage} alt="A doctor showing an older man his scan results on a tablet" />
+
+  <div className={styles.badge}>
+    <p className={styles.badgeTitle}>Compassion</p>
+    <p>Respect</p>
+    <p>Dignity</p>
+    <p>Always</p>
+  </div>
+</div>
     </section>
   );
 }
