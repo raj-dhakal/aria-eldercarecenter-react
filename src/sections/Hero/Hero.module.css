@@ -33,15 +33,14 @@
   line-height: 1.2;
   max-width: 500px;
 }
-.subtitle{
+.subtitle {
   max-width: 410px;
 }
 
-.buttons{
+.buttons {
   display: flex;
   gap: 16px;
   margin-top: 25px;
-
 }
 
 .primaryButton {
@@ -72,42 +71,47 @@
 
 .imageBox {
   flex: 1;
-  position: relative;        /* the "board" */
+  position: relative; /* the "board" */
 }
 
 .badge {
-  position: absolute;        /* the "sticky note" */
-  top: 50%;                  /* halfway down the photo */
-  right: 32px;               /* 32px from the right edge */
-  transform: translateY(-50%); /* nudge up by half its own height, so it's truly centered */
-  background-color: rgba(255, 255, 255, 0.9);  /* white, slightly see-through */
+  position: absolute; /* the "sticky note" */
+  top: 50%; /* halfway down the photo */
+  right: 32px; /* 32px from the right edge */
+  transform: translateY(
+    -50%
+  ); /* nudge up by half its own height, so it's truly centered */
+  background-color: rgba(255, 255, 255, 0.9); /* white, slightly see-through */
   padding: 20px 24px;
   border-radius: 16px;
   font-size: 14px;
   line-height: 1.8;
   color: var(--text-dark);
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);  /* soft shadow so it "lifts" off the photo */
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1); /* soft shadow so it "lifts" off the photo */
 }
 
 .badgeTitle {
   font-weight: 600;
-}.imageBox {
+}
+.imageBox {
   flex: 1;
-  position: relative;        /* the "board" */
+  position: relative; /* the "board" */
 }
 
 .badge {
-  position: absolute;        /* the "sticky note" */
-  top: 50%;                  /* halfway down the photo */
-  right: 32px;               /* 32px from the right edge */
-  transform: translateY(-50%); /* nudge up by half its own height, so it's truly centered */
-  background-color: rgba(255, 255, 255, 0.9);  /* white, slightly see-through */
+  position: absolute; /* the "sticky note" */
+  top: 50%; /* halfway down the photo */
+  right: 32px; /* 32px from the right edge */
+  transform: translateY(
+    -50%
+  ); /* nudge up by half its own height, so it's truly centered */
+  background-color: rgba(255, 255, 255, 0.9); /* white, slightly see-through */
   padding: 20px 24px;
   border-radius: 16px;
   font-size: 14px;
   line-height: 1.8;
   color: var(--text-dark);
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);  /* soft shadow so it "lifts" off the photo */
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1); /* soft shadow so it "lifts" off the photo */
 }
 
 .badgeTitle {
