@@ -29,4 +29,25 @@
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
   margin-top: 40px;
+  max-width: 1500px; /* never wider than 1200px */
+  margin: 40px auto 0; /* 40px on top, centered left/right */
+}
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .services {
+    padding: 48px 24px;
+  }
+
+  .title {
+    font-size: 26px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
 }
