@@ -1,6 +1,7 @@
-import Navbar from './components/Navbar/Navbar.jsx';
-import Hero from './sections/Hero/Hero.jsx';
-import Services from './sections/Services/Services.jsx';
+import Navbar from "./components/Navbar/Navbar.jsx";
+import Hero from "./sections/Hero/Hero.jsx";
+import Services from "./sections/Services/Services.jsx";
+import About from "./sections/About/About.jsx";
 
 function App() {
   return (
@@ -8,6 +9,7 @@ function App() {
       <Navbar />
       <Hero />
       <Services />
+      <About />
     </div>
   );
 }
