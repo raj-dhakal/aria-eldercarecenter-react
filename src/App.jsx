@@ -2,6 +2,8 @@ import Navbar from "./components/Navbar/Navbar.jsx";
 import Hero from "./sections/Hero/Hero.jsx";
 import Services from "./sections/Services/Services.jsx";
 import About from "./sections/About/About.jsx";
+import WhyChooseUs from "./sections/WhyChooseUs/WhyChooseUs.jsx";
+import Footer from "./components/Footer/Footer.jsx";
 
 function App() {
   return (
@@ -10,6 +12,8 @@ function App() {
       <Hero />
       <Services />
       <About />
+      <WhyChooseUs />
+      <Footer />
     </div>
   );
 }

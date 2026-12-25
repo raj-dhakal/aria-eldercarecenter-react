@@ -1,0 +1,23 @@
+.card {
+  text-align: center;
+}
+
+.icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  background-color: var(--white);
+  color: var(--green-dark);
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.title {
+  font-weight: 500;
+  color: var(--text-dark);
+  max-width: 220px;
+  margin: 0 auto;
+}
