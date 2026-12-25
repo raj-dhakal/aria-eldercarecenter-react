@@ -4,6 +4,7 @@ import Services from "./sections/Services/Services.jsx";
 import About from "./sections/About/About.jsx";
 import WhyChooseUs from "./sections/WhyChooseUs/WhyChooseUs.jsx";
 import Footer from "./components/Footer/Footer.jsx";
+import ScheduleBanner from "./sections/ScheduleBanner/ScheduleBanner.jsx";
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
       <Services />
       <About />
       <WhyChooseUs />
+      <ScheduleBanner />
       <Footer />
     </div>
   );
